@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u043B\u0430\u0431\u044B\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041A\u041F\u041E\\\u043B\u0430\u0431\u0430 7\\\u043B\u0430\u0431\u0430 7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2B2AF221-0AE2-4523-BDF5-5C0145DBBB4B}|\u043B\u0430\u0431\u0430 7.vcxproj|D:\\\u043B\u0430\u0431\u044B\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041A\u041F\u041E\\\u043B\u0430\u0431\u0430 7\\\u043B\u0430\u0431\u0430 7\\call.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2B2AF221-0AE2-4523-BDF5-5C0145DBBB4B}|\u043B\u0430\u0431\u0430 7.vcxproj|solutionrelative:call.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B2AF221-0AE2-4523-BDF5-5C0145DBBB4B}|\u043B\u0430\u0431\u0430 7.vcxproj|D:\\\u043B\u0430\u0431\u044B\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041A\u041F\u041E\\\u043B\u0430\u0431\u0430 7\\\u043B\u0430\u0431\u0430 7\\call.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2B2AF221-0AE2-4523-BDF5-5C0145DBBB4B}|\u043B\u0430\u0431\u0430 7.vcxproj|solutionrelative:call.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "call.h",
+              "DocumentMoniker": "D:\\\u043B\u0430\u0431\u044B\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041A\u041F\u041E\\\u043B\u0430\u0431\u0430 7\\\u043B\u0430\u0431\u0430 7\\call.h",
+              "RelativeDocumentMoniker": "call.h",
+              "ToolTip": "D:\\\u043B\u0430\u0431\u044B\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041A\u041F\u041E\\\u043B\u0430\u0431\u0430 7\\\u043B\u0430\u0431\u0430 7\\call.h",
+              "RelativeToolTip": "call.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-05-13T15:13:59.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "call.cpp",
+              "DocumentMoniker": "D:\\\u043B\u0430\u0431\u044B\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041A\u041F\u041E\\\u043B\u0430\u0431\u0430 7\\\u043B\u0430\u0431\u0430 7\\call.cpp",
+              "RelativeDocumentMoniker": "call.cpp",
+              "ToolTip": "D:\\\u043B\u0430\u0431\u044B\\2 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041A\u041F\u041E\\\u043B\u0430\u0431\u0430 7\\\u043B\u0430\u0431\u0430 7\\call.cpp*",
+              "RelativeToolTip": "call.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-05-13T15:13:45.051Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
